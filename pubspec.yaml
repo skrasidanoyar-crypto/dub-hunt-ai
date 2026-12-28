@@ -9,7 +9,7 @@ environment:
   sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
-  flutter:
+  flutter:  image_picker: ^1.1.2
     sdk: flutter
 
 dev_dependencies:
